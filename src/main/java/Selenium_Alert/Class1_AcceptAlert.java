@@ -16,6 +16,7 @@ public class Class1_AcceptAlert {
 
 	
 	//New code
+	//new code
 	@Test
 	public void intia1() throws InterruptedException {
 		WebDriverManager.chromedriver().setup();
