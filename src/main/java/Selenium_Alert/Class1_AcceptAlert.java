@@ -14,6 +14,8 @@ public class Class1_AcceptAlert {
 
 	public static WebDriver driver;
 
+	
+	//New Anita Raj Code on Master
 	@Test
 	public void intia1() throws InterruptedException {
 		WebDriverManager.chromedriver().setup();
